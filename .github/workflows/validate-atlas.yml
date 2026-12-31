@@ -110,6 +110,9 @@ jobs:
       - name: Validate ECS source-governed signal journeys
         run: npm run validate:ecs-journeys
 
+      - name: Validate ancestral synthase evidence and boundaries
+        run: npm run validate:synthase-evolution
+
       - name: Validate archaeology evidence and source boundaries
         run: npm run validate:archaeology
 

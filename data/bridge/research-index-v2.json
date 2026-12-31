@@ -42,11 +42,19 @@
       "expected_dataset_id": "cannabiverse-ecs-network-evidence",
       "expected_contract_version": "1.0.0",
       "human_efficacy_warning": "Clinical benefit and restored homeostasis are not established by receptor signaling or endogenous chemistry alone. Product-specific clinical claims remain scoped to their studied populations."
+    },
+    {
+      "id": "synthase-evolution",
+      "title": "Ancestral cannabinoid synthases · molecular evolution",
+      "evidence_url": "../evolution/synthase-evidence-v1.json",
+      "expected_dataset_id": "cannabiverse-synthase-evolution-evidence",
+      "expected_contract_version": "1.0.0",
+      "human_efficacy_warning": "Human efficacy and safety are not established by reconstructed enzyme activity, evolutionary inference or expression measurements."
     }
   ],
   "consumer_links": {
     "cannabiverse_bridge": "https://michaelwave369.github.io/Cannabiverse/app/bridge/",
     "sacred_medicine": "https://michaelwave369.github.io/cannabis-as-sacred-medicine/#research-bridge"
   },
-  "content_release": "5.0.0"
+  "content_release": "6.0.0"
 }

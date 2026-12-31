@@ -31,6 +31,10 @@ Current dataset:
 
 **145 is not a claim that only 145 phytocannabinoids exist.** Different inventories use different inclusion rules; later literature describes broader inventories.
 
+## Ancestral cannabinoid synthases · evidence exhibit v1
+
+[Explore the molecular evolution exhibit](https://michaelwave369.github.io/Cannabiverse/app/evolution/synthases.html) alongside, but separate from, the synthetic population simulator. Villard et al. (2026), [Plant Biotechnology Journal](https://doi.org/10.1111/pbi.70475), anchor a [versioned research feed](data/evolution/synthase-evidence-v1.json) with distinct experimental, historical-inference, hypothesis and limitation records. The Research Bridge indexes contextual references to existing cannabinoid acids, not new canon or clinical claims. [Methods and boundaries](docs/ancestral-synthases-v1.md) · `npm run validate:synthase-evolution`.
+
 ## Φ Ancestral Cannabis Simulator v0.1
 
 [Launch the Ancestral Cannabis Simulator](https://michaelwave369.github.io/Cannabiverse/app/evolution/) to explore four synthetic populations descending from an identical ancestral gene pool. A seeded local-first model demonstrates genetic drift and stylized fiber-, T-, and B-selection trajectories; T/B are **fictional allele labels**, not THC/CBD measurements or real genetic loci. Results export to JSON, and [methods and limits](docs/evolution-simulator-v0.1.md) make the distinction between modeled values, modern genomics, authenticated ancient DNA, and Eden speculation explicit. Run `npm run validate:evolution`; no canonical chemistry, evidence, or archaeology records are changed.
